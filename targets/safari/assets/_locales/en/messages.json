@@ -1,0 +1,10 @@
+{
+  "extension_name": {
+    "message": "URL Blocker",
+    "description": "The display name for the extension."
+  },
+  "extension_description": {
+    "message": "Blocks URLs that you added in the URL Blocker app (Safari).",
+    "description": "Description of what the extension does."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoAppGroupModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.appgroup.ExpoAppGroupModule"]
+  }
+}
